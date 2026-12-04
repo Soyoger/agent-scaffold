@@ -25,6 +25,12 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+.tmp/
+
+# Local environment files
+.env
+.env.*
+!.env.example
 
 # PyInstaller
 #   Usually these files are written by a python script from a template
@@ -150,7 +156,6 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -158,9 +163,6 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-
-# Conda environments
-conda-meta/
 
 # Spyder project settings
 .spyderproject
@@ -207,6 +209,12 @@ cython_debug/
 # .vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
+
+# Local answer artifacts
+.tmp/
+
+# Agent trace output (not a Session replay source)
+runs/
 
 # Ruff stuff:
 .ruff_cache/
